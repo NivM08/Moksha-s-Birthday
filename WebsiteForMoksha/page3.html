@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Things I Never Said</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: linear-gradient(to bottom right, #000000, #1a1a1a);
+      color: #ffd1dc;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3em;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .paragraph {
+      font-size: 1.2em;
+      line-height: 1.8;
+      margin-top: 20px;
+      text-align: center;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    .quotes {
+      margin-top: 50px;
+    }
+
+    .quote {
+      font-style: italic;
+      margin: 30px 0;
+      text-align: center;
+      font-size: 1.1em;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .quote:nth-child(1) { animation-delay: 0.5s; }
+    .quote:nth-child(2) { animation-delay: 1s; }
+    .quote:nth-child(3) { animation-delay: 1.5s; }
+    .quote:nth-child(4) { animation-delay: 2s; }
+
+    .button-container {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .button {
+      background-color: transparent;
+      color: #ffd1dc;
+      border: 2px solid #ffd1dc;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .button:hover {
+      background-color: #ffd1dc;
+      color: black;
+      box-shadow: 0 0 20px #ffd1dc;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>The Things I Never Said</h1>
+
+    <div class="paragraph">
+      There have been so many times I wanted to say something... but never did.<br>
+      I smiled through the screen when you texted, stayed awake longer just to hear your voice.<br>
+      I’ve written and erased messages more times than I can count.<br>
+      I’ve replayed our calls in my head like favorite songs.<br>
+      You never knew how just talking to you could heal a heavy day.<br>
+      You never knew how often I thought about you — even when we weren’t speaking.<br>
+      All those little things? They weren’t little to me.<br>
+      They were everything… and I never said a word.
+    </div>
+
+    <div class="quotes">
+      <div class="quote">“If silence could speak, you’d already know.”</div>
+      <div class="quote">“You were the calm in my chaos, without trying to be.”</div>
+      <div class="quote">“Sometimes, the heart speaks loudest in the quietest ways.”</div>
+      <div class="quote">“You were my favorite ‘what if’ — until now.”</div>
+    </div>
+
+    <div class="button-container">
+      <a href="page4.html">
+        <button class="button">Now it's time...</button>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

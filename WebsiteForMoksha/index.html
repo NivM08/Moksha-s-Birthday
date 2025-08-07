@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Moksha</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top left, #000000, #1a1a1a, #000000);
+      color: #f8e9d6;
+      font-family: 'Quicksand', sans-serif;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.5em;
+      color: #ffd1dc;
+      margin: 0;
+      text-shadow: 0 0 20px rgba(255, 192, 203, 0.4);
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+      font-size: 1.2em;
+      color: #fff;
+      max-width: 600px;
+      text-align: center;
+      margin: 20px;
+      animation: fadeIn 3s ease-in-out 1s forwards;
+      opacity: 0;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+      from {
+        opacity: 0;
+      }
+    }
+
+    .button {
+      background-color: transparent;
+      color: #ffd1dc;
+      border: 2px solid #ffd1dc;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 30px;
+      transition: all 0.3s ease-in-out;
+      animation: fadeIn 2s ease-in-out 2s forwards;
+      opacity: 0;
+    }
+
+    .button:hover {
+      background-color: #ffd1dc;
+      color: black;
+      box-shadow: 0 0 20px #ffd1dc;
+    }
+
+    /* Optional: subtle stars background */
+    .stars {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: url('https://cdn.pixabay.com/photo/2017/08/30/07/52/stars-2695562_1280.png') repeat;
+      opacity: 0.05;
+      animation: moveStars 60s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes moveStars {
+      from { background-position: 0 0; }
+      to { background-position: 10000px 5000px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+
+  <h1>Happy Birthday, Moksha!</h1>
+  <p>Today is a celebration of you — your light, your smile, your presence.  
+  And maybe... something more waiting ahead 💫</p>
+
+  <a href="page2.html">
+    <button class="button">Click to Begin the Journey 🎁</button>
+  </a>
+</body>
+</html>

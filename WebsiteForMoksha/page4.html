@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Truth Is...</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: linear-gradient(to bottom right, #000000, #1a1a1a);
+      color: #ffd1dc;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3em;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .paragraph {
+      font-size: 1.2em;
+      line-height: 1.8;
+      margin-top: 20px;
+      text-align: center;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    .quotes {
+      margin-top: 50px;
+    }
+
+    .quote {
+      font-style: italic;
+      margin: 30px 0;
+      text-align: center;
+      font-size: 1.1em;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .quote:nth-child(1) { animation-delay: 0.5s; }
+    .quote:nth-child(2) { animation-delay: 1s; }
+
+    .button-container {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .button {
+      background-color: transparent;
+      color: #ffd1dc;
+      border: 2px solid #ffd1dc;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .button:hover {
+      background-color: #ffd1dc;
+      color: black;
+      box-shadow: 0 0 20px #ffd1dc;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>The Truth Is...</h1>
+
+    <div class="paragraph">
+      The truth is... I’ve been in love with you for a long time.<br>
+      And maybe you had no idea. Or maybe you did — and waited for me to say it.<br>
+      I’ve hidden it behind laughter, silence, and every unsent message.<br>
+      I didn’t say it before because I was scared…<br>
+      Scared of losing what we already had.<br>
+      But not saying it? That’s been harder than anything.<br>
+      So here it is — finally:<br>
+      <strong style="color:#fff;">I love you, Moksha. Truly. Deeply. Silently. And now — fully.</strong>
+    </div>
+
+    <div class="quotes">
+      <div class="quote">“It was always you.”</div>
+      <div class="quote">“You weren’t just a part of my story — you were the plot twist.”</div>
+    </div>
+
+    <div class="button-container">
+      <a href="page5.html">
+        <button class="button">One Last Page...</button>
+      </a>
+    </div>
+  </div>
+</body>
+</html>

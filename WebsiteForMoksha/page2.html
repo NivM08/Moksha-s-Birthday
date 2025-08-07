@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Journey</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: linear-gradient(to bottom right, #000000, #1a1a1a);
+      color: #ffd1dc;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3em;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .paragraph {
+      font-size: 1.2em;
+      line-height: 1.8;
+      margin-top: 20px;
+      text-align: center;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+    }
+
+    .timeline {
+      margin-top: 50px;
+    }
+
+    .quote {
+      font-style: italic;
+      margin: 30px 0;
+      text-align: center;
+      font-size: 1.1em;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    .quote:nth-child(1) { animation-delay: 0.5s; }
+    .quote:nth-child(2) { animation-delay: 1s; }
+    .quote:nth-child(3) { animation-delay: 1.5s; }
+    .quote:nth-child(4) { animation-delay: 2s; }
+
+    .button-container {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .button {
+      background-color: transparent;
+      color: #ffd1dc;
+      border: 2px solid #ffd1dc;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .button:hover {
+      background-color: #ffd1dc;
+      color: black;
+      box-shadow: 0 0 20px #ffd1dc;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>The Journey of Us</h1>
+
+    <div class="paragraph">
+      We’ve shared words that made time stop. Random chats that stretched into the night,<br>
+      calls that felt like seconds though they lasted hours. From silly jokes to deep conversations,<br>
+      you’ve unknowingly become a constant in my every day. I still remember how just seeing your<br>
+      name pop up would lift my whole mood — how naturally everything flowed between us.<br>
+      There were days you didn’t even realize how much you helped me just by being there.<br>
+      Every laugh, every pause, every “hello” on the phone... I remember it all.<br>
+      Not because I had to, but because I wanted to.<br>
+      These little pieces of “us” are the moments I’ve carried quietly — until now.
+    </div>
+
+    <div class="timeline">
+      <div class="quote">“You always made me laugh when I needed it most. You didn’t even know.”</div>
+      <div class="quote">“I never told you, but those late-night calls... they became the best part of my day.”</div>
+      <div class="quote">“I was silently falling for you — word by word, call by call.”</div>
+    </div>
+
+    <div class="button-container">
+      <a href="page3.html">
+        <button class="button">There is more...</button>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
